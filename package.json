@@ -16,7 +16,8 @@
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "dev": "cross-env HTTPS=true SSL_CRT_FILE=./cert/local.www.adventure-works.com.pem SSL_KEY_FILE=./cert/local.www.adventure-works.com-key.pem HOST=local.www.adventure-works.com react-scripts start"
   },
   "eslintConfig": {
     "extends": [
@@ -35,5 +36,10 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
-  }
+  },
+  "devDependencies": {
+    "axios": "^1.10.0",
+    "cross-env": "^10.0.0"
+  },
+  "proxy": "https://scujxlc8zs397019114-rs.su.retail.dynamics.com"
 }
